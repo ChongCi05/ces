@@ -1,0 +1,11 @@
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
+  global-config:
+    db-config:
+      logic-delete-field: isDeleted  # 全局逻辑删除字段
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+      id-type: assign_id             # 雪花算法 ID
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl # 开发环境打印 SQL
